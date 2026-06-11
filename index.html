@@ -1,0 +1,1792 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>CBuildTech | Web Tasarım, Yazılım, SEO/GEO ve AI Çözümleri</title>
+  <meta name="description" content="CBuildTech; web tasarım, özel yazılım geliştirme, mobil uygulama, e-ticaret sistemleri, SEO/GEO, yapay zeka çözümleri ve API entegrasyonları sunan teknoloji şirketidir." />
+  <meta name="keywords" content="web tasarım, yazılım şirketi, özel yazılım, mobil uygulama, e-ticaret sistemi, SEO, GEO, yapay zeka çözümleri, API entegrasyon, CBuildTech" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="CBuildTech" />
+  <link rel="canonical" href="https://www.cbuildtech.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CBuildTech | Dijital Alanda Etki Kur" />
+  <meta property="og:description" content="Web, yazılım, SEO/GEO, yapay zeka, mobil uygulama ve entegrasyonlarla markanız için çalışan dijital sistemler kuruyoruz." />
+  <meta property="og:url" content="https://www.cbuildtech.com/" />
+  <meta property="og:site_name" content="CBuildTech" />
+  <meta property="og:locale" content="tr_TR" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CBuildTech | Dijital Alanda Etki Kur" />
+  <meta name="twitter:description" content="Web tasarım, özel yazılım, SEO/GEO, AI ve entegrasyon çözümleri." />
+  <meta name="theme-color" content="#3d315f" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "CBuildTech",
+    "url": "https://www.cbuildtech.com/",
+    "email": "destek@cbuildtech.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Meydan İstanbul AVM, Balkan Cd. No:62",
+      "addressLocality": "Ümraniye",
+      "addressRegion": "İstanbul",
+      "postalCode": "34770",
+      "addressCountry": "TR"
+    },
+    "areaServed": "Türkiye",
+    "description": "Web tasarım, özel yazılım geliştirme, mobil uygulama, e-ticaret sistemleri, SEO/GEO, yapay zeka çözümleri ve API entegrasyonları sunan teknoloji şirketi."
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f5f5f4;
+      --purple: #3d315f;
+      --purple-2: #55457c;
+      --text: #332b4c;
+      --muted: #777184;
+      --card: rgba(255, 255, 255, .82);
+      --card-border: rgba(61, 49, 95, .12);
+      --shadow: 0 28px 80px rgba(61, 49, 95, .11);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Montserrat", sans-serif;
+      background:
+        radial-gradient(circle at 50% 46%, rgba(61,49,95,.07), transparent 34%),
+        radial-gradient(circle at 18% 68%, rgba(61,49,95,.045), transparent 28%),
+        radial-gradient(circle at 82% 70%, rgba(61,49,95,.045), transparent 28%),
+        var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      min-height: 100vh;
+      position: relative;
+      overflow: hidden;
+      padding-bottom: 100px;
+    }
+
+    .page::before,
+    .pattern-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(61,49,95,.028) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(61,49,95,.028) 1px, transparent 1px);
+      background-size: 8px 8px;
+      pointer-events: none;
+    }
+
+    .nav {
+      width: min(1320px, calc(100% - 48px));
+      height: 84px;
+      margin: 0 auto;
+      padding: 0 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(61,49,95,.08);
+      background: rgba(245, 245, 244, .9);
+      backdrop-filter: blur(18px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 27px;
+      font-weight: 900;
+      letter-spacing: -1.8px;
+      color: var(--purple);
+      position: relative;
+      z-index: 105;
+    }
+
+    .logo .soft { font-weight: 600; opacity: .58; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      color: var(--purple);
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: .9px;
+      text-transform: uppercase;
+    }
+
+    .nav-links a { opacity: .88; transition: .2s ease; }
+    .nav-links a:hover { opacity: 1; }
+
+    .nav-cta {
+      min-width: 160px;
+      height: 54px;
+      padding: 0 26px;
+      border-radius: 999px;
+      background: var(--purple);
+      color: #fff !important;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 1 !important;
+      box-shadow: 0 18px 38px rgba(61,49,95,.18);
+    }
+
+    .nav-side {
+      border-left: 1px solid rgba(61,49,95,.35);
+      padding-left: 22px;
+      line-height: 1.2;
+      color: var(--purple);
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 14px;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 46px;
+      height: 46px;
+      border: 1px solid rgba(61,49,95,.14);
+      border-radius: 16px;
+      background: rgba(255,255,255,.78);
+      color: var(--purple);
+      cursor: pointer;
+      position: relative;
+      z-index: 105;
+      box-shadow: 0 12px 28px rgba(61,49,95,.08);
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--purple);
+      margin: 5px auto;
+      border-radius: 999px;
+      transition: .25s ease;
+    }
+
+    .menu-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .menu-toggle.active span:nth-child(2) { opacity: 0; }
+    .menu-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .hero {
+      width: min(1320px, calc(100% - 48px));
+      margin: 0 auto;
+      position: relative;
+      z-index: 5;
+      padding-top: 38px;
+    }
+
+    .hero-head { text-align: center; position: relative; z-index: 8; }
+
+    .hero-title {
+      font-size: clamp(40px, 5.15vw, 82px);
+      line-height: 1.03;
+      letter-spacing: 1.2px;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--purple-2);
+    }
+
+    .hero-title span { color: var(--purple); }
+
+    .stage {
+      display: grid;
+      grid-template-columns: 250px minmax(560px, 1fr) 250px;
+      align-items: center;
+      gap: 34px;
+      min-height: 720px;
+      margin-top: 10px;
+    }
+
+    .cards { display: grid; gap: 18px; transform: translateY(34px); }
+
+    .card {
+      min-height: 126px;
+      padding: 22px 22px 20px;
+      border-radius: 24px;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      transition: .25s ease;
+    }
+
+    .card::before,
+    .service-card::before,
+    .industry-card::before,
+    .package-card::before,
+    .proof-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 18% 0%, rgba(61,49,95,.09), transparent 38%);
+      opacity: 0;
+      transition: .25s ease;
+    }
+
+    .card:hover,
+    .service-card:hover,
+    .industry-card:hover,
+    .package-card:hover,
+    .proof-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(61,49,95,.24);
+    }
+
+    .card:hover::before,
+    .service-card:hover::before,
+    .industry-card:hover::before,
+    .package-card:hover::before,
+    .proof-card:hover::before { opacity: 1; }
+
+    .icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      color: var(--purple);
+      background: rgba(61,49,95,.055);
+      border: 1px solid rgba(61,49,95,.11);
+      margin-bottom: 16px;
+      font-weight: 900;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card h3 {
+      font-size: 19px;
+      line-height: 1.15;
+      letter-spacing: -.5px;
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 1;
+      color: var(--purple);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.6;
+      font-weight: 600;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card .arrow {
+      position: absolute;
+      right: 20px;
+      top: 22px;
+      font-size: 30px;
+      color: var(--purple);
+      opacity: .65;
+    }
+
+    .hero-visual {
+      position: relative;
+      width: min(720px, 98%);
+      aspect-ratio: 1 / 1;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform: translateY(-28px);
+      isolation: isolate;
+    }
+
+    .hero-visual::before {
+      content: "";
+      position: absolute;
+      inset: 7%;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at center, rgba(255,255,255,.9), rgba(255,255,255,.32) 52%, transparent 72%);
+      border: 1px solid rgba(61,49,95,.10);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 28px 70px rgba(61,49,95,.08);
+      z-index: -1;
+    }
+
+    .hero-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background-image:
+        linear-gradient(rgba(61,49,95,.026) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(61,49,95,.026) 1px, transparent 1px);
+      background-size: 9px 9px;
+      mask-image: radial-gradient(circle at center, #000 0%, #000 56%, transparent 78%);
+      pointer-events: none;
+      z-index: -2;
+    }
+
+    .hero-core-image {
+      width: min(640px, 96%);
+      height: auto;
+      display: block;
+      object-fit: contain;
+      filter: drop-shadow(0 32px 62px rgba(61,49,95,.2));
+      animation: floatCore 5s ease-in-out infinite;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-tag {
+      position: absolute;
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.93);
+      border: 1px solid rgba(61,49,95,.12);
+      box-shadow: 0 14px 34px rgba(61,49,95,.08);
+      color: var(--purple);
+      text-transform: uppercase;
+      white-space: nowrap;
+      z-index: 4;
+    }
+
+    .hero-tag strong {
+      display: block;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      line-height: 1.1;
+    }
+
+    .hero-tag span {
+      display: block;
+      margin-top: 4px;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      color: rgba(61,49,95,.6);
+    }
+
+    .tag-1 { left: 2%; top: 28%; }
+    .tag-2 { right: 2%; top: 27%; }
+    .tag-3 { left: 10%; bottom: 17%; }
+    .tag-4 { right: 9%; bottom: 17%; }
+
+    @keyframes floatCore {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-9px) scale(1.012); }
+    }
+
+    .process {
+      width: min(1030px, 100%);
+      margin: 110px auto 0;
+      padding: 18px;
+      border-radius: 24px;
+      background: rgba(255,255,255,.62);
+      border: 1px solid rgba(61,49,95,.11);
+      backdrop-filter: blur(18px);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      box-shadow: 0 24px 70px rgba(61,49,95,.08);
+      position: relative;
+      z-index: 6;
+    }
+
+    .step { display: flex; gap: 14px; align-items: center; text-align: left; padding: 10px; }
+
+    .num {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-size: 20px;
+      color: var(--purple);
+      background: rgba(61,49,95,.055);
+      border: 1px solid rgba(61,49,95,.11);
+      font-weight: 800;
+    }
+
+    .step b { display: block; font-size: 15px; color: var(--purple); margin-bottom: 4px; }
+    .step span { color: var(--muted); font-size: 12.5px; line-height: 1.35; font-weight: 600; }
+
+    .section { position: relative; z-index: 5; padding: 115px 0; }
+    .pattern-bg { position: relative; }
+
+    .section-inner {
+      width: min(1320px, calc(100% - 48px));
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .section-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 44px;
+      margin-bottom: 42px;
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      margin-bottom: 18px;
+      color: var(--purple);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      max-width: 820px;
+      font-size: clamp(36px, 4vw, 64px);
+      line-height: 1.02;
+      letter-spacing: -1.8px;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--purple);
+    }
+
+    .section-desc {
+      max-width: 460px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+      font-weight: 600;
+    }
+
+    .primary-pill {
+      min-height: 56px;
+      padding: 0 26px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--purple);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: .6px;
+      text-transform: uppercase;
+      box-shadow: 0 18px 42px rgba(61,49,95,.18);
+      transition: .25s ease;
+    }
+
+    .primary-pill:hover { transform: translateY(-4px); box-shadow: 0 24px 54px rgba(61,49,95,.24); }
+
+    .strategy-section {
+      background:
+        radial-gradient(circle at 78% 42%, rgba(61,49,95,.075), transparent 30%),
+        linear-gradient(180deg, rgba(245,245,244,0) 0%, rgba(255,255,255,.45) 44%, rgba(245,245,244,0) 100%);
+    }
+
+    .strategy-inner {
+      width: min(1320px, calc(100% - 48px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      align-items: center;
+      gap: 70px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .strategy-copy h2 {
+      max-width: 760px;
+      font-size: clamp(38px, 4.2vw, 68px);
+      line-height: 1.02;
+      letter-spacing: -1.6px;
+      font-weight: 900;
+      color: var(--purple);
+      text-transform: uppercase;
+    }
+
+    .strategy-copy p {
+      max-width: 680px;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.85;
+      font-weight: 600;
+    }
+
+    .strategy-btn { margin-top: 34px; }
+
+    .strategy-map {
+      position: relative;
+      width: min(520px, 100%);
+      aspect-ratio: 1;
+      margin-left: auto;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at center, rgba(255,255,255,.86) 0%, rgba(255,255,255,.6) 28%, rgba(255,255,255,.24) 58%, transparent 74%),
+        radial-gradient(circle at center, rgba(61,49,95,.075), transparent 70%);
+      filter: drop-shadow(0 32px 70px rgba(61,49,95,.11));
+    }
+
+    .map-orbit {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      border: 2px solid rgba(61,49,95,.12);
+    }
+
+    .orbit-one { width: 92%; height: 92%; }
+    .orbit-two { width: 68%; height: 68%; border-color: rgba(61,49,95,.16); }
+    .orbit-three { width: 42%; height: 42%; border-color: rgba(61,49,95,.2); }
+
+    .map-core {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      background: rgba(255,255,255,.84);
+      border: 1px solid rgba(61,49,95,.13);
+      box-shadow: 0 18px 44px rgba(61,49,95,.1);
+      z-index: 4;
+    }
+
+    .map-core strong { display: block; font-size: 22px; color: var(--purple); letter-spacing: -1px; }
+    .map-core span { display: block; margin-top: -38px; font-size: 10px; font-weight: 900; color: rgba(61,49,95,.52); letter-spacing: .8px; text-transform: uppercase; }
+
+    .map-node {
+      position: absolute;
+      min-width: 172px;
+      width: auto;
+      height: 76px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.92);
+      border: 1px solid rgba(61,49,95,.13);
+      box-shadow: 0 14px 34px rgba(61,49,95,.08);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 20px;
+      z-index: 5;
+      white-space: nowrap;
+    }
+
+    .map-node b {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: var(--purple);
+      background: rgba(61,49,95,.06);
+      border: 1px solid rgba(61,49,95,.1);
+      font-size: 13px;
+    }
+
+    .map-node span { display: block; flex: 1; font-size: 11px; font-weight: 900; color: var(--purple); letter-spacing: .08em; line-height: 1; text-transform: uppercase; }
+    .node-1 { left: 3%; top: 14%; }
+    .node-2 { right: 3%; top: 14%; }
+    .node-3 { right: 1%; bottom: 12%; }
+    .node-4 { left: 1%; bottom: 12%; }
+
+    .map-lines { position: absolute; inset: 0; z-index: 2; }
+    .map-lines path {
+      fill: none;
+      stroke: rgba(61,49,95,.22);
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-dasharray: 600;
+      stroke-dashoffset: 600;
+      animation: draw 2.6s ease forwards;
+    }
+
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+
+    .service-card {
+      min-height: 245px;
+      padding: 26px;
+      border-radius: 28px;
+      background: rgba(255,255,255,.76);
+      border: 1px solid rgba(61,49,95,.12);
+      box-shadow: 0 22px 64px rgba(61,49,95,.08);
+      position: relative;
+      overflow: hidden;
+      transition: .25s ease;
+    }
+
+    .service-card .service-no {
+      position: absolute;
+      right: 22px;
+      bottom: 12px;
+      font-size: 54px;
+      font-weight: 900;
+      color: rgba(61,49,95,.055);
+      letter-spacing: -4px;
+    }
+
+    .service-card b { position: relative; z-index: 1; display: block; margin-top: 18px; font-size: 21px; line-height: 1.15; color: var(--purple); letter-spacing: -.7px; }
+    .service-card p { position: relative; z-index: 1; margin-top: 14px; color: var(--muted); font-size: 13.5px; line-height: 1.65; font-weight: 600; }
+
+    .industry-section { background: linear-gradient(180deg, rgba(255,255,255,.35), rgba(245,245,244,0)); }
+    .industry-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+    .industry-card {
+      min-height: 170px;
+      padding: 24px;
+      border-radius: 26px;
+      background: rgba(255,255,255,.7);
+      border: 1px solid rgba(61,49,95,.11);
+      box-shadow: 0 20px 58px rgba(61,49,95,.07);
+      position: relative;
+      overflow: hidden;
+      transition: .25s ease;
+    }
+
+    .industry-card span {
+      display: inline-flex;
+      width: 38px;
+      height: 38px;
+      border-radius: 14px;
+      align-items: center;
+      justify-content: center;
+      color: var(--purple);
+      background: rgba(61,49,95,.055);
+      border: 1px solid rgba(61,49,95,.1);
+      font-weight: 900;
+      margin-bottom: 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .industry-card b { display: block; position: relative; z-index: 1; font-size: 18px; line-height: 1.2; color: var(--purple); letter-spacing: -.4px; }
+    .industry-card p { position: relative; z-index: 1; margin-top: 10px; color: var(--muted); font-size: 13px; line-height: 1.55; font-weight: 600; }
+
+    .packages-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: stretch; }
+
+    .package-card {
+      padding: 28px;
+      min-height: 420px;
+      border-radius: 30px;
+      background: rgba(255,255,255,.78);
+      border: 1px solid rgba(61,49,95,.12);
+      box-shadow: 0 24px 70px rgba(61,49,95,.09);
+      position: relative;
+      overflow: hidden;
+      transition: .25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .package-card.featured {
+      background: var(--purple);
+      color: #fff;
+      transform: translateY(-14px);
+      box-shadow: 0 34px 90px rgba(61,49,95,.18);
+    }
+
+    .package-card.featured:hover { transform: translateY(-19px); }
+
+    .package-tag {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(61,49,95,.06);
+      border: 1px solid rgba(61,49,95,.1);
+      color: var(--purple);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+    }
+
+    .featured .package-tag { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.2); color: #fff; }
+    .package-card h3 { margin-top: 22px; font-size: 27px; line-height: 1.05; letter-spacing: -1px; color: var(--purple); }
+    .featured h3 { color: #fff; }
+    .package-card p { margin-top: 14px; color: var(--muted); font-size: 14px; line-height: 1.65; font-weight: 600; }
+    .featured p { color: rgba(255,255,255,.72); }
+
+    .package-list { list-style: none; margin-top: 24px; display: grid; gap: 12px; }
+    .package-list li { color: var(--muted); font-size: 13px; line-height: 1.45; font-weight: 700; display: flex; gap: 10px; }
+    .package-list li::before { content: "✓"; color: var(--purple); font-weight: 900; }
+    .featured .package-list li { color: rgba(255,255,255,.78); }
+    .featured .package-list li::before { color: #fff; }
+
+    .package-link {
+      margin-top: auto;
+      min-height: 48px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--purple);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+    }
+
+    .featured .package-link { background: #fff; color: var(--purple); }
+
+    .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 42px; }
+
+    .proof-card {
+      min-height: 210px;
+      padding: 28px;
+      border-radius: 28px;
+      background: rgba(255,255,255,.72);
+      border: 1px solid rgba(61,49,95,.11);
+      box-shadow: 0 22px 64px rgba(61,49,95,.07);
+      position: relative;
+      overflow: hidden;
+      transition: .25s ease;
+    }
+
+    .proof-card b { display: block; font-size: 21px; color: var(--purple); line-height: 1.2; position: relative; z-index: 1; }
+    .proof-card p { margin-top: 13px; color: var(--muted); font-size: 13.5px; line-height: 1.65; font-weight: 600; position: relative; z-index: 1; }
+
+    .contact-section {
+      position: relative;
+      z-index: 5;
+      padding: 130px 0 90px;
+      background:
+        radial-gradient(circle at 72% 36%, rgba(61,49,95,.08), transparent 30%),
+        linear-gradient(180deg, rgba(245,245,244,0), rgba(255,255,255,.44), rgba(245,245,244,0));
+    }
+
+    .contact-inner {
+      width: min(1320px, calc(100% - 48px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 54px;
+      align-items: start;
+      position: relative;
+      z-index: 2;
+    }
+
+    .contact-copy h2 {
+      max-width: 720px;
+      font-size: clamp(38px, 4.6vw, 72px);
+      line-height: .98;
+      letter-spacing: -2px;
+      font-weight: 900;
+      color: var(--purple);
+      text-transform: uppercase;
+    }
+
+    .contact-copy > p {
+      max-width: 620px;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.8;
+      font-weight: 600;
+    }
+
+    .offer-form {
+      padding: 34px;
+      border-radius: 34px;
+      background: rgba(255,255,255,.82);
+      border: 1px solid rgba(61,49,95,.13);
+      box-shadow: 0 28px 84px rgba(61,49,95,.11);
+      backdrop-filter: blur(18px);
+      display: grid;
+      gap: 18px;
+    }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+    .offer-form label {
+      display: grid;
+      gap: 9px;
+      color: var(--purple);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .offer-form input,
+    .offer-form select,
+    .offer-form textarea {
+      width: 100%;
+      border: 1px solid rgba(61,49,95,.13);
+      background: rgba(245,245,244,.72);
+      color: var(--purple);
+      border-radius: 18px;
+      padding: 16px 17px;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      outline: none;
+      transition: .2s ease;
+    }
+
+    .offer-form textarea { min-height: 130px; resize: vertical; }
+
+    .offer-form input:focus,
+    .offer-form select:focus,
+    .offer-form textarea:focus {
+      border-color: rgba(61,49,95,.34);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(61,49,95,.06);
+    }
+
+    .offer-form button {
+      min-height: 58px;
+      border: none;
+      border-radius: 999px;
+      background: var(--purple);
+      color: #fff;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      cursor: pointer;
+      box-shadow: 0 20px 48px rgba(61,49,95,.2);
+      transition: .25s ease;
+    }
+
+    .offer-form button:hover { transform: translateY(-4px); box-shadow: 0 26px 64px rgba(61,49,95,.26); }
+
+    .footer {
+      position: relative;
+      z-index: 5;
+      background: rgba(255,255,255,.54);
+      border-top: 1px solid rgba(61,49,95,.1);
+      padding: 64px 0 28px;
+    }
+
+    .footer-inner {
+      width: min(1320px, calc(100% - 48px));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr .8fr 1fr;
+      gap: 36px;
+    }
+
+    .footer-brand {
+      font-size: 30px;
+      font-weight: 900;
+      letter-spacing: -1.8px;
+      color: var(--purple);
+    }
+
+    .footer-brand span { opacity: .58; font-weight: 600; }
+
+    .footer p {
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.7;
+      font-weight: 600;
+      max-width: 360px;
+    }
+
+    .footer-col h3 {
+      color: var(--purple);
+      font-size: 13px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .footer-col a,
+    .footer-col span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.8;
+      margin-bottom: 8px;
+    }
+
+    .footer-bottom {
+      width: min(1320px, calc(100% - 48px));
+      margin: 42px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid rgba(61,49,95,.08);
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .mail-float {
+      position: fixed;
+      right: 32px;
+      bottom: 30px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--purple);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      z-index: 20;
+      box-shadow: 0 18px 40px rgba(61,49,95,.24);
+      font-size: 22px;
+    }
+
+    @media (max-width: 1100px) {
+      body.menu-open { overflow: hidden; }
+
+      .nav {
+        width: calc(100% - 28px);
+        height: 82px;
+        margin: 0 auto;
+        padding: 0 18px 0 22px;
+        border-radius: 0 0 26px 26px;
+        background: #f5f5f4;
+        border-bottom: 1px solid rgba(61,49,95,.09);
+        z-index: 999;
+      }
+
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+        width: 48px;
+        height: 48px;
+        margin-right: 2px;
+        background: #fff;
+        border: 1px solid rgba(61,49,95,.14);
+        border-radius: 18px;
+        box-shadow: 0 12px 28px rgba(61,49,95,.08);
+      }
+
+      .menu-toggle span {
+        width: 21px;
+        height: 2px;
+        margin: 3px auto;
+      }
+
+      .nav-links {
+        position: fixed;
+        left: 14px;
+        right: 14px;
+        top: 92px;
+        height: calc(100vh - 106px);
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        background: #f5f5f4;
+        border: 1px solid rgba(61,49,95,.1);
+        border-radius: 30px;
+        box-shadow: 0 30px 90px rgba(61,49,95,.16);
+        backdrop-filter: none;
+        overflow-y: auto;
+        transform: translateX(110%);
+        opacity: 1;
+        pointer-events: auto;
+        transition: transform .32s cubic-bezier(.22,.8,.22,1);
+        z-index: 998;
+      }
+
+      .nav-links.open { transform: translateX(0); }
+
+      .nav-links a {
+        width: 100%;
+        min-height: 68px;
+        display: flex;
+        align-items: center;
+        padding: 0 26px;
+        border-radius: 24px;
+        background: rgba(255,255,255,.9);
+        border: 1px solid rgba(61,49,95,.08);
+        color: var(--purple);
+        font-size: 21px;
+        font-weight: 900;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        opacity: 1;
+        box-shadow: 0 18px 44px rgba(61,49,95,.06);
+      }
+
+      .nav-links .nav-cta {
+        min-width: unset;
+        height: 68px;
+        justify-content: center;
+        background: var(--purple);
+        color: #fff !important;
+        margin-top: 4px;
+      }
+
+      .nav-side { display: none; }
+
+      .stage {
+        grid-template-columns: 1fr;
+        gap: 56px;
+        margin-top: 0;
+        min-height: auto;
+      }
+
+      .cards {
+        grid-template-columns: repeat(3, 1fr);
+        transform: translateY(0);
+        gap: 22px;
+      }
+
+      .left-cards { order: 2; }
+      .right-cards { order: 3; }
+
+      .hero-visual {
+        order: 1;
+        width: min(620px, 88vw);
+        transform: translateY(0);
+        margin-bottom: 24px;
+      }
+
+      .process {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 40px;
+      }
+
+      .strategy-inner,
+      .contact-inner {
+        grid-template-columns: 1fr;
+        gap: 50px;
+      }
+
+      .strategy-map { margin: 0 auto; }
+
+      .strategy-copy { text-align: center; }
+
+      .strategy-copy h2,
+      .strategy-copy p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .section-top { display: block; }
+      .section-desc { margin-top: 18px; }
+
+      .services-grid,
+      .industry-grid,
+      .packages-grid,
+      .proof-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .package-card.featured { transform: none; }
+      .package-card.featured:hover { transform: translateY(-5px); }
+
+      .footer-inner { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 720px) {
+      .nav {
+        width: calc(100% - 22px);
+        height: 76px;
+        padding: 0 14px 0 18px;
+      }
+
+      .menu-toggle {
+        width: 46px;
+        height: 46px;
+        border-radius: 17px;
+        margin-right: 0;
+      }
+
+      .nav-links {
+        left: 11px;
+        right: 11px;
+        top: 86px;
+        height: calc(100vh - 98px);
+        padding: 18px;
+        border-radius: 26px;
+      }
+
+      .nav-links a {
+        min-height: 62px;
+        font-size: 18px;
+        padding: 0 22px;
+      }
+
+      .logo { font-size: 20px; }
+
+      .hero {
+        width: calc(100% - 24px);
+        padding-top: 32px;
+      }
+
+      .hero-title {
+        font-size: 38px;
+        letter-spacing: .6px;
+      }
+
+      .stage { gap: 18px; }
+
+      .hero-visual {
+        width: min(390px, 96vw);
+        margin-bottom: 10px;
+      }
+
+      .hero-core-image {
+        width: 108%;
+        max-width: 430px;
+      }
+
+      .hero-tag {
+        padding: 7px 10px;
+      }
+
+      .hero-tag strong {
+        font-size: 8px;
+        letter-spacing: .06em;
+      }
+
+      .hero-tag span {
+        display: none;
+      }
+
+      .tag-1 { left: -2px; top: 26%; }
+      .tag-2 { right: -2px; top: 26%; }
+      .tag-3 { left: 8px; bottom: 16%; }
+      .tag-4 { right: 8px; bottom: 16%; }
+
+      .cards,
+      .process,
+      .services-grid,
+      .industry-grid,
+      .packages-grid,
+      .proof-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        width: 100%;
+        min-height: 210px;
+      }
+
+      .process { margin-top: 36px; }
+
+      .section,
+      .strategy-section,
+      .contact-section {
+        padding: 80px 0;
+      }
+
+      .section-inner,
+      .strategy-inner,
+      .contact-inner {
+        width: calc(100% - 24px);
+      }
+
+      .strategy-copy h2,
+      .section-title,
+      .contact-copy h2 {
+        font-size: 34px;
+        letter-spacing: -.8px;
+      }
+
+      .strategy-copy p,
+      .section-desc,
+      .contact-copy > p {
+        font-size: 14px;
+      }
+
+      .strategy-map { width: min(100%, 360px); }
+      .map-core { width: 112px; height: 112px; }
+      .map-core strong { font-size: 18px; }
+      .map-core span { display: none; }
+
+      .map-node {
+        min-width: 138px;
+        height: 56px;
+        padding: 8px 12px;
+        gap: 10px;
+      }
+
+      .map-node b {
+        width: 28px;
+        height: 28px;
+        font-size: 11px;
+      }
+
+      .map-node span {
+        font-size: 9px;
+        letter-spacing: .05em;
+      }
+
+      .form-row { grid-template-columns: 1fr; }
+
+      .offer-form {
+        padding: 22px;
+        border-radius: 28px;
+      }
+
+      .footer-inner,
+      .footer-bottom {
+        width: calc(100% - 24px);
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .mail-float {
+        width: 52px;
+        height: 52px;
+        right: 20px;
+        bottom: 20px;
+      }
+    }
+  
+/* Final transparent PNG hero tuning */
+.hero-core-image {
+  width: min(650px, 98%) !important;
+  filter: drop-shadow(0 36px 74px rgba(61,49,95,.20)) !important;
+}
+
+.hero-visual {
+  width: min(740px, 100%) !important;
+  transform: translateY(-26px);
+}
+
+.tag-1 { left: 0 !important; top: 24% !important; }
+.tag-2 { right: 0 !important; top: 24% !important; }
+.tag-3 { left: 8% !important; bottom: 12% !important; }
+.tag-4 { right: 7% !important; bottom: 12% !important; }
+
+@media (max-width: 1100px) {
+  .hero-visual {
+    width: min(650px, 90vw) !important;
+    transform: translateY(0);
+  }
+  .hero-core-image {
+    width: min(560px, 98%) !important;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero-visual {
+    width: min(420px, 98vw) !important;
+    margin-bottom: 8px;
+  }
+  .hero-core-image {
+    width: 108% !important;
+    max-width: 440px !important;
+  }
+  .tag-1 { left: -2px !important; top: 25% !important; }
+  .tag-2 { right: -2px !important; top: 25% !important; }
+  .tag-3 { left: 8px !important; bottom: 14% !important; }
+  .tag-4 { right: 8px !important; bottom: 14% !important; }
+}
+
+
+/* Real transparent asset tuning */
+.hero-core-image {
+  mix-blend-mode: normal !important;
+  background: transparent !important;
+}
+
+/* Honeypot – ekrandan gizle */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+  pointer-events: none;
+  tab-size: -1;
+  height: 0;
+  width: 0;
+  border: none;
+  padding: 0;
+}
+
+/* Form feedback mesajları */
+.cf-feedback {
+  padding: 16px 20px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.cf-feedback--success {
+  background: rgba(61, 49, 95, 0.07);
+  border: 1px solid rgba(61, 49, 95, 0.18);
+  color: var(--purple);
+}
+.cf-feedback--error {
+  background: rgba(200, 40, 40, 0.07);
+  border: 1px solid rgba(200, 40, 40, 0.2);
+  color: #b02020;
+}
+
+/* Submit buton disabled durumu */
+.offer-form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: 0 10px 28px rgba(61,49,95,.12) !important;
+}
+
+</style>
+</head>
+
+<body>
+  <main class="page">
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#" class="logo" aria-label="CBuildTech ana sayfa">
+        <span>CBuild<span class="soft">Tech</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç veya kapat" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#paketler">Paketler</a>
+        <a href="#sektorler">Çözümler</a>
+        <a href="#yaklasim">CBuildTech</a>
+        <a href="#neden">Neden Biz?</a>
+        <a href="#teklif" class="nav-cta">Teklif Al</a>
+        <div class="nav-side">Dijital<br>Yazılım</div>
+      </div>
+    </nav>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-head">
+        <h1 class="hero-title" id="hero-title">
+          Dijital Alanda<br>
+          <span>Etki Kur</span>
+        </h1>
+      </div>
+
+      <div class="stage">
+        <div class="cards left-cards">
+          <article class="card">
+            <span class="arrow">›</span>
+            <div class="icon">▣</div>
+            <h3>Web & Marka</h3>
+            <p>Dijital kimliğini güçlendiren hızlı ve güven veren web deneyimleri.</p>
+          </article>
+
+          <article class="card">
+            <span class="arrow">›</span>
+            <div class="icon">&lt;/&gt;</div>
+            <h3>Yazılım Geliştirme</h3>
+            <p>Ölçeklenebilir, güvenli ve iş süreçlerine göre özel çözümler.</p>
+          </article>
+
+          <article class="card">
+            <span class="arrow">›</span>
+            <div class="icon">⌕</div>
+            <h3>SEO / GEO</h3>
+            <p>Google ve yapay zeka aramalarında görünürlük stratejisi.</p>
+          </article>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <img class="hero-core-image" src="assets/cbuildtech-digital-core-transparent.png" alt="" loading="eager" />
+
+          <div class="hero-tag tag-1">
+            <strong>Marka Üssü</strong>
+            <span>Web & Varlık</span>
+          </div>
+
+          <div class="hero-tag tag-2">
+            <strong>Akıllı Hamle</strong>
+            <span>AI & Otomasyon</span>
+          </div>
+
+          <div class="hero-tag tag-3">
+            <strong>Görünürlük Hattı</strong>
+            <span>SEO / GEO</span>
+          </div>
+
+          <div class="hero-tag tag-4">
+            <strong>Bağlantı Merkezi</strong>
+            <span>API & Sistem</span>
+          </div>
+        </div>
+
+        <div class="cards right-cards">
+          <article class="card">
+            <span class="arrow">›</span>
+            <div class="icon">◎</div>
+            <h3>Yapay Zeka</h3>
+            <p>Akıllı otomasyon, içerik, veri ve operasyon çözümleri.</p>
+          </article>
+
+          <article class="card">
+            <span class="arrow">›</span>
+            <div class="icon">▯</div>
+            <h3>Mobil Uygulamalar</h3>
+            <p>iOS ve Android için hızlı, şık ve kullanıcı odaklı mobil deneyimler.</p>
+          </article>
+
+          <article class="card">
+            <span class="arrow">›</span>
+            <div class="icon">⌘</div>
+            <h3>Entegrasyonlar</h3>
+            <p>CRM, ERP, ödeme, kargo, API ve üçüncü parti sistem bağlantıları.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="process">
+        <div class="step"><div class="num">01</div><div><b>Analiz</b><span>Veriyi analiz eder, fırsatları belirleriz.</span></div></div>
+        <div class="step"><div class="num">02</div><div><b>Strateji</b><span>Doğru hamlelerle etki alanı kurarız.</span></div></div>
+        <div class="step"><div class="num">03</div><div><b>Uygulama</b><span>Teknolojiyle stratejiyi gerçeğe dönüştürürüz.</span></div></div>
+        <div class="step"><div class="num">04</div><div><b>Büyüme</b><span>Sürekli optimize eder, etkiyi büyütürüz.</span></div></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="section strategy-section pattern-bg" id="yaklasim">
+    <div class="strategy-inner">
+      <div class="strategy-copy">
+        <span class="section-kicker">CBUILDTECH YAKLAŞIMI</span>
+        <h2>Dijital büyüme rastgele hamlelerle değil, doğru stratejiyle kurulur.</h2>
+        <p>CBuildTech’te her projeyi yalnızca bir web sitesi ya da yazılım işi olarak görmeyiz. Markanın hedefini, müşteri yolculuğunu, satış potansiyelini ve teknik ihtiyaçlarını aynı strateji haritası içinde ele alırız.</p>
+        <p>Böylece tasarım, yazılım, SEO/GEO, yapay zeka ve entegrasyon çözümleri ayrı ayrı çalışan parçalar değil; markanın dijital etki alanını büyüten tek bir sistem haline gelir.</p>
+        <a href="#hizmetler" class="primary-pill strategy-btn">Dijital Hamleleri İncele <span>→</span></a>
+      </div>
+
+      <div class="strategy-map" aria-hidden="true">
+        <div class="map-orbit orbit-one"></div>
+        <div class="map-orbit orbit-two"></div>
+        <div class="map-orbit orbit-three"></div>
+        <div class="map-core"><strong>CBuild</strong><span>Strategy Core</span></div>
+        <div class="map-node node-1"><b>01</b><span>Analiz</span></div>
+        <div class="map-node node-2"><b>02</b><span>Strateji</span></div>
+        <div class="map-node node-3"><b>03</b><span>Uygulama</span></div>
+        <div class="map-node node-4"><b>04</b><span>Büyüme</span></div>
+        <svg class="map-lines" viewBox="0 0 520 520" preserveAspectRatio="none">
+          <path d="M260 260 C205 210,160 175,118 126"/>
+          <path d="M260 260 C330 204,380 166,424 126"/>
+          <path d="M260 260 C333 322,378 360,426 408"/>
+          <path d="M260 260 C198 330,164 365,110 410"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pattern-bg" id="hizmetler">
+    <div class="section-inner">
+      <div class="section-top">
+        <div>
+          <span class="section-kicker">HİZMETLER</span>
+          <h2 class="section-title">Etki alanını büyüten dijital hamleler</h2>
+        </div>
+        <p class="section-desc">Her hizmeti tek başına değil, markanın satış, görünürlük, operasyon ve büyüme sisteminin parçası olarak konumlandırırız.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card"><div class="icon">▣</div><b>Kurumsal Web Tasarım</b><p>Güven veren, hızlı, mobil uyumlu, dönüşüm odaklı ve marka hissi güçlü web siteleri tasarlarız.</p><span class="service-no">01</span></article>
+        <article class="service-card"><div class="icon">&lt;/&gt;</div><b>Özel Yazılım Geliştirme</b><p>Panel, CRM, portal, SaaS, operasyon ve raporlama süreçleri için ölçeklenebilir yazılım geliştiririz.</p><span class="service-no">02</span></article>
+        <article class="service-card"><div class="icon">▯</div><b>Mobil Uygulama</b><p>iOS ve Android için kullanıcı odaklı, hızlı, sade ve sürdürülebilir mobil deneyimler oluştururuz.</p><span class="service-no">03</span></article>
+        <article class="service-card"><div class="icon">◈</div><b>E-Ticaret Sistemleri</b><p>Ürün, stok, ödeme, sipariş, kampanya ve kargo akışlarını satış odaklı altyapıya bağlarız.</p><span class="service-no">04</span></article>
+        <article class="service-card"><div class="icon">⌕</div><b>SEO / GEO</b><p>Google ve yapay zeka arama sonuçlarında görünürlük için teknik yapı ve içerik stratejisi kurarız.</p><span class="service-no">05</span></article>
+        <article class="service-card"><div class="icon">◎</div><b>Yapay Zeka Çözümleri</b><p>Chatbot, içerik, destek, analiz ve operasyon süreçlerinde AI destekli otomasyonlar geliştiririz.</p><span class="service-no">06</span></article>
+        <article class="service-card"><div class="icon">⌘</div><b>API & Entegrasyon</b><p>CRM, ERP, ödeme, kargo, muhasebe ve üçüncü parti sistemleri tek dijital yapıda birleştiririz.</p><span class="service-no">07</span></article>
+        <article class="service-card"><div class="icon">↗</div><b>Dijital Danışmanlık</b><p>Markanın dijital büyüme yönünü, ürünleşme fırsatlarını ve teknik yol haritasını birlikte planlarız.</p><span class="service-no">08</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section industry-section pattern-bg" id="sektorler">
+    <div class="section-inner">
+      <div class="section-top">
+        <div>
+          <span class="section-kicker">SEKTÖR ÇÖZÜMLERİ</span>
+          <h2 class="section-title">Her sektör için aynı site değil, doğru dijital sistem</h2>
+        </div>
+        <p class="section-desc">İşletmenin sektörü, müşterinin beklentisi ve satış süreci değiştikçe dijital çözümün kurgusu da değişir.</p>
+      </div>
+
+      <div class="industry-grid">
+        <article class="industry-card"><span>01</span><b>Güzellik Merkezleri</b><p>Randevu, hizmet tanıtımı, lokasyon güveni ve sosyal kanıt odaklı web yapıları.</p></article>
+        <article class="industry-card"><span>02</span><b>Klinik & Sağlık</b><p>Güven, uzmanlık, bilgilendirme ve başvuru dönüşümünü öne çıkaran sistemler.</p></article>
+        <article class="industry-card"><span>03</span><b>Oto Ekspertiz</b><p>Paket, lokasyon, güven ve hızlı iletişim odaklı dijital vitrinler.</p></article>
+        <article class="industry-card"><span>04</span><b>Restoran & Kafe</b><p>Menü, rezervasyon, kampanya ve yerel görünürlüğü güçlendiren yapılar.</p></article>
+        <article class="industry-card"><span>05</span><b>E-Ticaret Markaları</b><p>Satış, stok, kampanya, ödeme ve kargo akışlarını büyümeye hazırlayan çözümler.</p></article>
+        <article class="industry-card"><span>06</span><b>Kurumsal Firmalar</b><p>Marka algısı, hizmet anlatımı ve kurumsal güveni yükselten web sistemleri.</p></article>
+        <article class="industry-card"><span>07</span><b>Sigorta & Finans</b><p>Lead, teklif, başvuru ve müşteri yolculuğunu sadeleştiren dijital akışlar.</p></article>
+        <article class="industry-card"><span>08</span><b>Eğitim Kurumları</b><p>Program, başvuru, kayıt ve bilgilendirme süreçlerini güçlendiren yapılar.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pattern-bg" id="paketler">
+    <div class="section-inner">
+      <div class="section-top">
+        <div>
+          <span class="section-kicker">PAKETLER</span>
+          <h2 class="section-title">İhtiyaca göre doğru dijital hamle</h2>
+        </div>
+        <p class="section-desc">Başlangıç sitesinden özel yazılıma, AI otomasyondan büyüme sistemine kadar farklı seviyelerde çözüm üretiriz.</p>
+      </div>
+
+      <div class="packages-grid">
+        <article class="package-card"><span class="package-tag">Başlangıç</span><h3>Launch Web</h3><p>Hızlı yayına alınacak kurumsal web sitesi isteyen işletmeler için.</p><ul class="package-list"><li>Kurumsal web tasarım</li><li>Mobil uyumlu yapı</li><li>Temel SEO kurulumu</li><li>İletişim ve teklif akışı</li></ul><a class="package-link" href="#teklif">Teklif Al</a></article>
+        <article class="package-card featured"><span class="package-tag">Önerilen</span><h3>Growth Web</h3><p>Premium algı, SEO/GEO ve dönüşüm odaklı büyüme isteyen markalar için.</p><ul class="package-list"><li>Premium UI/UX tasarım</li><li>SEO/GEO sayfa kurgusu</li><li>Blog ve içerik altyapısı</li><li>Dönüşüm odaklı CTA sistemi</li></ul><a class="package-link" href="#teklif">Projeni Başlat</a></article>
+        <article class="package-card"><span class="package-tag">Özel Sistem</span><h3>Custom System</h3><p>Panel, CRM, portal, entegrasyon ve operasyon yazılımı isteyen firmalar için.</p><ul class="package-list"><li>Özel yazılım geliştirme</li><li>Admin / müşteri paneli</li><li>API entegrasyonları</li><li>Raporlama ve iş akışları</li></ul><a class="package-link" href="#teklif">Görüşelim</a></article>
+        <article class="package-card"><span class="package-tag">AI</span><h3>AI Automation</h3><p>Operasyon, içerik, destek ve veri süreçlerini otomatikleştirmek isteyenler için.</p><ul class="package-list"><li>AI destekli iş akışları</li><li>Chatbot / destek sistemi</li><li>İçerik üretim süreçleri</li><li>Veri ve otomasyon kurgusu</li></ul><a class="package-link" href="#teklif">Planla</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pattern-bg" id="neden">
+    <div class="section-inner">
+      <div class="section-top">
+        <div>
+          <span class="section-kicker">NEDEN CBUILDTECH?</span>
+          <h2 class="section-title">Sadece tasarım değil, çalışan sistem kuruyoruz</h2>
+        </div>
+      </div>
+
+      <div class="proof-grid">
+        <article class="proof-card"><b>Stratejiyle başlarız</b><p>Markayı, hedef kitleyi ve satış yolculuğunu anlamadan tasarıma geçmeyiz.</p></article>
+        <article class="proof-card"><b>Teknik altyapıyı önemseriz</b><p>Hız, güvenlik, ölçeklenebilirlik ve entegrasyon kabiliyetini baştan planlarız.</p></article>
+        <article class="proof-card"><b>Görünürlüğü düşünürüz</b><p>SEO/GEO, içerik yapısı ve AI arama görünürlüğünü web deneyiminin parçası yaparız.</p></article>
+        <article class="proof-card"><b>Dönüşüme odaklanırız</b><p>Sayfaların sadece güzel görünmesini değil, ziyaretçiyi aksiyona taşımasını hedefleriz.</p></article>
+        <article class="proof-card"><b>Entegrasyon kurarız</b><p>Web sitesini CRM, ERP, ödeme, kargo, muhasebe ve API sistemleriyle konuştururuz.</p></article>
+        <article class="proof-card"><b>Yayın sonrası geliştiririz</b><p>İş yayına çıkınca bitmez; ölçer, iyileştirir ve büyüme hamlelerini sürdürürüz.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section pattern-bg" id="teklif">
+    <div class="contact-inner">
+      <div class="contact-copy">
+        <span class="section-kicker">TEKLİF FORMU</span>
+        <h2>Projeni anlatalım,<br>doğru dijital hamleyi birlikte planlayalım.</h2>
+        <p>Web tasarım, özel yazılım, e-ticaret, SEO/GEO, yapay zeka veya entegrasyon ihtiyacın için bize birkaç bilgi bırak. Ekibimiz en kısa sürede sana dönüş yapsın.</p>
+      </div>
+
+      <form class="offer-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label>Ad Soyad *<input type="text" id="cf-fullName" name="fullName" placeholder="Adınızı yazın" autocomplete="name"></label>
+          <label>Telefon *<input type="tel" id="cf-phone" name="phone" placeholder="05xx xxx xx xx" autocomplete="tel"></label>
+        </div>
+        <label>Firma Adı<input type="text" id="cf-companyName" name="companyName" placeholder="Firma adınız (opsiyonel)" autocomplete="organization"></label>
+        <label>E-posta<input type="email" id="cf-email" name="email" placeholder="ornek@mail.com" autocomplete="email"></label>
+        <label>İlgilendiğiniz Hizmet
+          <select id="cf-serviceType" name="serviceType">
+            <option value="">Seçiniz...</option>
+            <option>Web Tasarım</option>
+            <option>Özel Yazılım</option>
+            <option>Mobil Uygulama</option>
+            <option>E-Ticaret Sistemi</option>
+            <option>SEO / GEO</option>
+            <option>Yapay Zeka Çözümleri</option>
+            <option>Entegrasyon / API</option>
+          </select>
+        </label>
+        <label>Proje Detayı *<textarea id="cf-message" name="message" placeholder="Projenizi, ihtiyacınızı veya hedefinizi kısaca anlatın"></textarea></label>
+
+        <!-- Honeypot: botlar doldurur, insanlar görmez -->
+        <input type="text" id="cf-website" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" class="hp-field">
+
+        <!-- Form geri bildirim mesajı -->
+        <div id="cf-feedback" class="cf-feedback" role="alert" aria-live="polite" style="display:none"></div>
+
+        <button type="submit" id="cf-submit">Teklif Talebi Gönder <span>→</span></button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">CBuild<span>Tech</span></div>
+        <p>Web tasarım, özel yazılım, SEO/GEO, yapay zeka ve entegrasyon çözümleriyle markalar için çalışan dijital sistemler kurarız.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Menü</h3>
+        <a href="#yaklasim">CBuildTech</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#sektorler">Çözümler</a>
+        <a href="#paketler">Paketler</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Hizmetler</h3>
+        <a href="#hizmetler">Web Tasarım</a>
+        <a href="#hizmetler">Özel Yazılım</a>
+        <a href="#hizmetler">SEO / GEO</a>
+        <a href="#hizmetler">Yapay Zeka</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>İletişim</h3>
+        <a href="mailto:destek@cbuildtech.com">destek@cbuildtech.com</a>
+        <span>Meydan İstanbul AVM, Balkan Cd. No:62</span>
+        <span>34770 Ümraniye/İstanbul</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 CBuildTech. Tüm hakları saklıdır.</span>
+      <span>Web · Yazılım · SEO/GEO · AI · Entegrasyon</span>
+    </div>
+  </footer>
+
+  <a href="mailto:destek@cbuildtech.com" class="mail-float" aria-label="CBuildTech e-posta gönder">✉</a>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.classList.toggle("active", isOpen);
+      document.body.classList.toggle("menu-open", isOpen);
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.classList.remove("active");
+        document.body.classList.remove("menu-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+
+  <script>
+    /* ========================================================
+       CBuildTech İletişim Formu – API Entegrasyonu
+       Endpoint: POST https://api.cbuildtech.com/api/leads/contact-form
+    ======================================================== */
+
+    const API_BASE_URL = "https://api.cbuildtech.com";
+
+    (function () {
+      const form     = document.getElementById("contactForm");
+      const btnEl    = document.getElementById("cf-submit");
+      const feedback = document.getElementById("cf-feedback");
+
+      function showFeedback(msg, isSuccess) {
+        feedback.textContent = msg;
+        feedback.className = "cf-feedback cf-feedback--" + (isSuccess ? "success" : "error");
+        feedback.style.display = "block";
+        feedback.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+
+      function setSubmitting(loading) {
+        btnEl.disabled = loading;
+        btnEl.innerHTML = loading
+          ? "Gönderiliyor... <span>⌛</span>"
+          : "Teklif Talebi Gönder <span>→</span>";
+      }
+
+      function validateForm(data) {
+        const errors = [];
+
+        if (!data.fullName.trim()) {
+          errors.push("Ad Soyad zorunludur.");
+        }
+        if (!data.phone.trim()) {
+          errors.push("Telefon zorunludur.");
+        }
+        if (!data.message.trim()) {
+          errors.push("Mesaj zorunludur.");
+        } else if (data.message.trim().length < 10) {
+          errors.push("Mesaj en az 10 karakter olmalıdır.");
+        }
+        if (data.email && data.email.trim()) {
+          const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRe.test(data.email.trim())) {
+            errors.push("Geçerli bir e-posta adresi giriniz.");
+          }
+        }
+
+        return errors;
+      }
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        feedback.style.display = "none";
+
+        const payload = {
+          fullName:    (document.getElementById("cf-fullName").value  || "").trim(),
+          companyName: (document.getElementById("cf-companyName").value || "").trim() || null,
+          phone:       (document.getElementById("cf-phone").value    || "").trim(),
+          email:       (document.getElementById("cf-email").value    || "").trim() || null,
+          serviceType: (document.getElementById("cf-serviceType").value || "").trim() || null,
+          message:     (document.getElementById("cf-message").value  || "").trim(),
+          sourcePage:  window.location.href,
+          referrer:    document.referrer || null,
+          userAgent:   navigator.userAgent,
+          website:     document.getElementById("cf-website").value || ""
+        };
+
+        // Frontend validation
+        const errors = validateForm(payload);
+        if (errors.length > 0) {
+          showFeedback(errors.join(" "), false);
+          return;
+        }
+
+        setSubmitting(true);
+
+        try {
+          const res = await fetch(API_BASE_URL + "/api/leads/contact-form", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+
+          const data = await res.json();
+
+          if (res.ok && data.success) {
+            showFeedback("Talebiniz başarıyla alındı. En kısa sürede sizinle iletişime geçeceğiz.", true);
+            form.reset();
+          } else {
+            const msg = (data.errors && data.errors.length > 0)
+              ? data.errors.join(" ")
+              : "Bir sorun oluştu. Lütfen bilgileri kontrol edip tekrar deneyin.";
+            showFeedback(msg, false);
+          }
+        } catch (err) {
+          showFeedback("Şu anda talebiniz gönderilemedi. Lütfen daha sonra tekrar deneyin.", false);
+        } finally {
+          setSubmitting(false);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
